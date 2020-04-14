@@ -4,6 +4,8 @@
 * Integrity of the information is more important than its confidentiality in most commercial systems
 * Well-formed transaction and separation of duty
 
+Src: [https://www.giac.org/paper/gsec/835/clark-wilson-security-model/101747](https://www.giac.org/paper/gsec/835/clark-wilson-security-model/101747)
+
 <img src="https://github.com/dennisholee/SecurityDojo/blob/master/00_Images/Clark_Wilson.png" width="400" />
 
 Src: [https://slideplayer.com/slide/9386011/](https://slideplayer.com/slide/9386011/)
